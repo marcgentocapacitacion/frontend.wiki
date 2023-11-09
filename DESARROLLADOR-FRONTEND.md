@@ -1,0 +1,39 @@
+Modulo 1
+
+Como desarrollar un tema personalizado:
+• Arquitectura de Magento 2 y Model-View-Controller
+• Interfaz de línea de comandos de Magento 2
+• Archivos de tema de Magento 2
+• Sistema de caché Magento 2
+• Sistema de diseño Magento 2
+• Donde y como se crea la estructura de archivos para un tema
+personalizado para Magento 2.4.6
+◦ Modos de Magento
+◦ Depuración del tema de Magento 2
+• Cuáles son sus beneficios, ventas y desventajas
+
+Presentación
+
+Modulo 2
+
+Como desarrollar un módulo básico, Intermedio y Avanzado para Frontend:
+• Creación, revisión y modo de aplicación de la estructura de archivo
+para ver desde lo más básico hasta lo más complejo de un módulo
+para frontend.
+
+Presentación
+
+Modulo 3
+
+Entendiendo a como se trabaja la Biblioteca UI de Magento 2
+• Preprocesamiento LESS y CSS
+◦ Variables personalizadas
+◦ funciones
+◦ Mixins
+◦ Operadores
+◦ Nestings (anidamientos)
+• LESS compilación en Magento 2
+
+Presentación
+
+Modulo 4
