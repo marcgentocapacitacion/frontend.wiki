@@ -40,3 +40,16 @@ Presentación [Clase_01_FrontEnd_01112023.pptx](https://github.com/marcgentocapa
 
 ### Modulo 4
 
+**Práctica creación de un tema receptivo de Magento 2**
+
+* Proyecto temático
+* Gestionar dependencias con Composer
+* Composer en sistemas operativos tipo Unix y Windows
+* Construyendo el tema de la librería
+* Aplicar un nuevo CSS al tema de la librería
+* Crear el logotipo de la librería
+* Cambiar el diseño de una tienda Magento 2
+* Agregar contenido con Magento CMS
+* Mostrar categorías destacadas en la página de inicio
+* Como de desarrollan plantillas en Magento 2
+
