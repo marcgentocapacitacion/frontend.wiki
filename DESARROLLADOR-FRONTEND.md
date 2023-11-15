@@ -53,3 +53,17 @@ Presentación [Clase_01_FrontEnd_01112023.pptx](https://github.com/marcgentocapa
 * Mostrar categorías destacadas en la página de inicio
 * Como de desarrollan plantillas en Magento 2
 
+### Modulo 5
+
+**Depuración de Magento 2 Styles**
+
+* Aumento de la productividad mediante la creación de estilos en una prueba de flujo
+* Estilo de depuración en Magento
+* Modo de depuración del lado del cliente
+* Modo de depuración del lado del servidor
+* Usar el corredor de tareas Grunt para depurar
+* Instalar Node.js en Linux, Windows
+* Instalado Grunt
+* Prueba de Grunt
+* Aplicar cambios a la librería con Grunt
+
