@@ -104,3 +104,16 @@ Presentación
 Presentación 
 [Clase_06_FrontEnd_15112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13430252/Clase_06_FrontEnd_15112023.pptx)
 
+
+### Modulo 7
+
+**Magento 2 JavaScript**
+
+* Estructura JavaScript de Magento 2
+* Inicializando y localizando el componente JavaScript
+* Inicializando JavaScript
+* Mapeando los recursos de JavaScript
+* Widgets jquery de Magento
+* Crear un widget de pestañas
+* Practica como desarrollar un componente jCarousel para un módulo
+
