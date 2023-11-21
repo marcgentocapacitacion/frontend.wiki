@@ -84,7 +84,7 @@ Presentación [Clase_01_FrontEnd_01112023.pptx](https://github.com/marcgentocapa
   * Bookmark
   * Resize
   * Sticky header
-*Form component
-*UI components control de definition file
-*Practica modulo Form de ejemplo
+* Form component
+* UI components control de definition file
+* Practica modulo Form de ejemplo
 
