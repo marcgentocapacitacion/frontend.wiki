@@ -12,7 +12,7 @@
 * Depuración del tema de Magento 2
 * Cuáles son sus beneficios, ventas y desventajas
 
-Presentación [Clase_02_FrontEnd_06112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13312967/Clase_02_FrontEnd_06112023.pptx)
+Presentación 
 
 ### Modulo 2
 
@@ -22,7 +22,7 @@ Presentación [Clase_02_FrontEnd_06112023.pptx](https://github.com/marcgentocapa
 para ver desde lo más básico hasta lo más complejo de un módulo
 para frontend.
 
-Presentación [Clase_01_FrontEnd_01112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13312963/Clase_01_FrontEnd_01112023.pptx)
+Presentación
 
 ### Modulo 3
 
@@ -36,7 +36,7 @@ Presentación [Clase_01_FrontEnd_01112023.pptx](https://github.com/marcgentocapa
   * Nestings (anidamientos)
 * LESS compilación en Magento 2
 
-Presentación [Clase_01_FrontEnd_01112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13312963/Clase_01_FrontEnd_01112023.pptx)
+Presentación
 
 ### Modulo 4
 
