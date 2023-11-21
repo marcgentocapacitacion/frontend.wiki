@@ -74,16 +74,16 @@ Presentación [Clase_01_FrontEnd_01112023.pptx](https://github.com/marcgentocapa
 * Componentes de la interfaz de usuario de Magento
 * UI component listing/grid de cuadrícula
 * UI listing/grid componentes secundarios de la cuadrícula
-**Filter
-**Pagination
-**TreeMass action
-**Column
-**UI-select
-**Multiselect
-**Inline edit
-**Bookmark
-**Resize
-**Sticky header
+  * Filter
+  * Pagination
+  * TreeMass action
+  * Column
+  * UI-select
+  * Multiselect
+  * Inline edit
+  * Bookmark
+  * Resize
+  * Sticky header
 *Form component
 *UI components control de definition file
 *Practica modulo Form de ejemplo
