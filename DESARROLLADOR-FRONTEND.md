@@ -13,6 +13,8 @@
 * Cuáles son sus beneficios, ventas y desventajas
 
 Presentación 
+[Clase_01_FrontEnd_01112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13429637/Clase_01_FrontEnd_01112023.pptx)
+
 
 ### Modulo 2
 
@@ -22,7 +24,9 @@ Presentación
 para ver desde lo más básico hasta lo más complejo de un módulo
 para frontend.
 
-Presentación
+Presentación 
+[Clase_02_FrontEnd_06112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13430235/Clase_02_FrontEnd_06112023.pptx)
+
 
 ### Modulo 3
 
@@ -36,7 +40,8 @@ Presentación
   * Nestings (anidamientos)
 * LESS compilación en Magento 2
 
-Presentación
+Presentación [Clase_03_FrontEnd_06112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13430240/Clase_03_FrontEnd_06112023.pptx)
+
 
 ### Modulo 4
 
@@ -53,6 +58,10 @@ Presentación
 * Mostrar categorías destacadas en la página de inicio
 * Como de desarrollan plantillas en Magento 2
 
+Presentación 
+[Clase_04_FrontEnd_06112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13430244/Clase_04_FrontEnd_06112023.pptx)
+
+
 ### Modulo 5
 
 **Depuración de Magento 2 Styles**
@@ -66,6 +75,10 @@ Presentación
 * Instalado Grunt
 * Prueba de Grunt
 * Aplicar cambios a la librería con Grunt
+
+Presentación 
+[Clase_05_FrontEnd_06112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13430249/Clase_05_FrontEnd_06112023.pptx)
+
 
 ### Modulo 6
 
@@ -87,4 +100,7 @@ Presentación
 * Form component
 * UI components control de definition file
 * Practica modulo Form de ejemplo
+
+Presentación 
+[Clase_06_FrontEnd_15112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13430252/Clase_06_FrontEnd_15112023.pptx)
 
