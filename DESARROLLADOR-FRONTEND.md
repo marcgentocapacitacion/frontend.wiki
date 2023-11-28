@@ -117,3 +117,18 @@ Presentación
 * Crear un widget de pestañas
 * Practica como desarrollar un componente jCarousel para un módulo
 
+### Modulo 8
+
+**Desarrollo avanzado para Frontend**
+
+* Requerimientos técnicos
+* Confurando un Playground
+* Llamar e inicializar componentes JS
+* Conocer requireJS
+* Como reemplazar componentes de widget jQuery
+* Extendiendo componentes de widgets jQuery
+* Crear componentes de widgets jQuery
+* Crear componentes UI / KnockoutJS
+* Extendiendo componentes UI / KnockoutJS
+[Clase_08_FrontEnd_27112023.pptx](https://github.com/marcgentocapacitacion/frontend/files/13483563/Clase_08_FrontEnd_27112023.pptx)
+
